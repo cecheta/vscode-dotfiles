@@ -5,7 +5,8 @@ set -euo pipefail
 sudo apt-get update && sudo apt-get install -y \
     gnupg2 \
     ripgrep \
-    vim
+    vim \
+    xclip
 
 # Configure package feeds for npm, pip, and uv
 printf '%s\n' \
